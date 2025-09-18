@@ -2,21 +2,21 @@
 
 
 .caixa1{
-    background-color: aliceblue;
-    border:10px solid black ;
-    width: 300px;
-    height: 150px;
-    border-radius: 10px;
-    padding: 10px;
+    background-color: aliceblue;/*cor do fundo do quadrado*/
+    border:10px solid black ;/*por uma borda no quadrado*/
+    width: 300px;/*alargar o quadrado*/
+    height: 150px;/*alargar o quadrado*/
+    border-radius: 10px;/*borda testura*/
+    padding: 10px;/*borda testura*/
     margin-left:40%;;
 }
 .color1{
-    color: red;
-    background-color: brown;
-    padding: 5px;
+    color: red;/*mudar cores*/
+    background-color: brown;/*mudar cores*/
+    padding: 5px;/*dar testura*/
 }
 .color2{
-    color: aquamarine;
-    background-color: blue;
-    padding: 5px;
+    color: aquamarine;/*mudar cores*/
+    background-color: blue;/*mudar cores*/
+    padding: 5px;/*dar testura*/
 }
